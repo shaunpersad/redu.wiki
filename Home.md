@@ -42,3 +42,6 @@ your application-level state, and any of its descendant `SubscriberComponents` m
 can include action functions to request application-level state changes.
 
 In short, Redu brings React's component-level state management up to the application level.
+
+---
+Next: [How does it work?](https://github.com/shaunpersad/redu/wiki/How-does-it-work%3F)
