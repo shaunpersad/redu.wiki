@@ -1,5 +1,12 @@
+### Contents
 * [Redu: Introduction](https://github.com/shaunpersad/redu/wiki/Redu:-Introduction)
+    * [What is it?](https://github.com/shaunpersad/redu/wiki/Redu:-Introduction#what-is-it)
 * [How does it work?](https://github.com/shaunpersad/redu/wiki/How-does-it-work%3F)
 * [What problems does Redu solve?](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F)
+    * [Problem #1: threading props down multiple levels](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F#problem-1-threading-props-down-multiple-levels)
+    * [Problem #2: Scattered application state](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F#problem-2-scattered-application-state)
+    * [Problem #3: Redux boilerplate](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F#problem-3-redux-boilerplate)
 * [Usage](https://github.com/shaunpersad/redu/wiki/Usage)
+    * [Installation](https://github.com/shaunpersad/redu/wiki/Usage#installation)
+    * [API](https://github.com/shaunpersad/redu/wiki/Usage#api)
 * [Examples: Basic](https://github.com/shaunpersad/redu/wiki/Examples:-Basic)
