@@ -13,3 +13,6 @@ can "cut the line" to receive exactly what they need from that `StoreComponent`.
 
 `StoreComponents` and `SubscriberComponents` are just regular `React.Components` themselves, so you get all the familiarity, 
 freedom, and tooling that "vanilla" React provides, but with the powerful benefits of application-level state management.
+
+---
+Next: [What problems does Redu solve?](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F)
