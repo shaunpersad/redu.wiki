@@ -49,3 +49,6 @@ and reducers, and if what you need to do is asynchronous, there are even more ho
 With Redu, the process is almost exactly the same as creating a stateful feature in a single "vanilla" component, with 
 the addition of implementing simple `toProps` functions to allow ancestor components to derive what they need out of the
 store as props.
+
+---
+Next: [Usage](https://github.com/shaunpersad/redu/wiki/Usage)
