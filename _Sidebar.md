@@ -1,6 +1,6 @@
 ### Contents
-* [Redu: Introduction](https://github.com/shaunpersad/redu/wiki/Redu:-Introduction)
-    * [What is it?](https://github.com/shaunpersad/redu/wiki/Redu:-Introduction#what-is-it)
+* [Home](https://github.com/shaunpersad/redu/wiki)
+    * [What is it?](https://github.com/shaunpersad/redu/wiki#what-is-it)
 * [How does it work?](https://github.com/shaunpersad/redu/wiki/How-does-it-work%3F)
 * [What problems does Redu solve?](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F)
     * [Problem #1: threading props down multiple levels](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F#problem-1-threading-props-down-multiple-levels)
