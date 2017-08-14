@@ -40,5 +40,6 @@ the `SubscriberComponent` as props.
 ###### -`SubscriberComponent.WrappedComponent`: `React.Component`
 This property will return the `Component` that was wrapped by `subscribe(Component, toProps)`. It is not directly settable.
 
+
 ----
 Next: [Examples: Basic](https://github.com/shaunpersad/redu/wiki/Examples:-Basic)
