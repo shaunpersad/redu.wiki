@@ -1,5 +1,3 @@
-# Redu
-
 Simple application-level state management for React apps.
 
 
