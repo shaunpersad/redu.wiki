@@ -8,8 +8,8 @@ the application-level state.
 `subscribe(Component, toProps)` creates and returns a `SubscriberComponent`. `SubscriberComponents` can derive props directly out of 
 the `StoreComponent's` state, props, and action functions via the `toProps` function, and pass them down to the components that they wrap.
 
-With just these two concepts, you can keep your application state in a single store, and any descendant components
-can "cut the line" to receive exactly what they need from that store.
+With just these two concepts, you can keep your application state in a single `StoreComponent`, and any descendant components
+can "cut the line" to receive exactly what they need from that `StoreComponent`.
 
 `StoreComponents` and `SubscriberComponents` are just regular `React.Components` themselves, so you get all the familiarity, 
 freedom, and tooling that "vanilla" React provides, but with the powerful benefits of application-level state management.
