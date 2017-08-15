@@ -1,57 +1,43 @@
-# Redu
-Simple application-level state management for React apps.
+## Installation
 
-
-## What is it?
-
-As far as state management solutions go, Redux is already simple.  At least, that's the idea.  The reality is that while action creators, actions, and reducers are simple, open-ended concepts, their implementations can become unwieldy, and often leaves us with a lot of boilerplate.
-
-What _is_ simple, is React's built-in **component-level** state management, where events trigger action functions, which in turn call `setState`, to update that component's state:
-```jsx harmony
-class Counter extends React.Component {
-  constructor(props) {
-      super(props);
-      this.state = { value: 0 }; // initial state
-      this.increment = this.increment.bind(this);
-  }
-  
-  increment() { // action function, which calls this.setState
-    this.setState(prevState => ({
-        value: prevState.value + 1 // hooray, the state is updated!
-    }));       
-  }
-  
-  render() {
-    return (
-      <div>
-        {this.state.value}
-        <button onClick={this.increment}>+</button>
-      </div>
-    )
-  }
-}
+```bash
+npm install redu
 ```
 
-No reducers, no string constants, just _event_ => _action function_ => _setState_.
 
-Redu performs this exact same flow, but at an **application level**, where a single `StoreComponent's` state acts as your application-level state, and any of its descendant `SubscriberComponents` may derive props from this state, which can include action functions to request application-level state changes.
+## API
 
-In short, Redu brings React's component-level state management up to the application level.
-
-
-## How does it work?
-
-Redu is comprised of two functions: `createStore(Component)`, and `createSubscriber(Component, toProps)`.
-
-Both functions take in a `React.Component`, and create and return wrapper components around them.
-
-`createStore(Component)` creates and returns a `StoreComponent`. `StoreComponents` wrap your top-level component and manages the application-level state.
-
-`createSubscriber(Component, toProps)` creates and returns a `SubscriberComponent`. `SubscriberComponents` can derive props directly out of the `StoreComponent's` state, props, and action functions via the `toProps` function, and pass them down to the components that they wrap.
-
-With just these two concepts, you can keep your application state in a single `StoreComponent`, and any descendant components can "cut the line" to receive exactly what they need from that `StoreComponent`.
-
-`StoreComponents` and `SubscriberComponents` are just regular `React.Components` themselves, so you get all the familiarity, freedom, and tooling that "vanilla" React provides, but with the powerful benefits of application-level state management.
+Redu is comprised of just two functions: `createStore(Component)`, and `createSubscriber(Component, toProps)`.
 
 ---
-Next: [What problems does Redu solve?](https://github.com/shaunpersad/redu/wiki/What-problems-does-Redu-solve%3F)
+### `createStore(Component: React.Component)`: `StoreComponent`
+Creates and returns a `StoreComponent` wrapped around the supplied `Component`.
+
+#### `StoreComponent`
+A `React.Component` that wraps another, and houses your application-level state. Because it is simply a regular React component, you have access to all the usual React component API's (e.g. `StoreComponent.defaultProps`), in addition to the following provided by Redu:
+
+##### -`StoreComponent.initialState`: `Object`
+Setting this property with an object will provide the `StoreComponent` with its initial state. The `StoreComponent's` state will be made available to `SubscriberComponents` via the `toProps` function.
+
+##### -`StoreComponent.actions`: `Object`
+Setting this property with an object of functions will provide the `StoreComponent` with action functions that will be bound to the StoreComponent instance when it is created. These actions will be made available to `SubscriberComponents` via the `toProps` function.
+
+##### -`StoreComponent.WrappedComponent`: `React.Component`
+This property will return the `Component` that was wrapped by `createStore(Component)`. It is not directly settable.
+
+---
+### `createSubscriber(Component: React.Component, toProps: function)`: `SubscriberComponent`
+Creates and returns a `SubscriberComponent` wrapped around the supplied `Component`.
+
+###### `toProps(storeState: Object, storeProps: Object, storeActions: Object)`: `Object`
+Gives you access to the `StoreComponent's` state, props, and actions. It must return an object, which will be passed into the `SubscriberComponent` as props.
+
+#### `SubscriberComponent`
+A `React.Component` that wraps another, and can derive props from its ancestor `StoreComponent's` state, props, and action functions. Similar to `StoreComponent`, it also has the following:
+
+##### -`SubscriberComponent.WrappedComponent`: `React.Component`
+This property will return the `Component` that was wrapped by `createSubscriber(Component, toProps)`. It is not directly settable.
+
+
+----
+Next: [Examples: Basic](https://github.com/shaunpersad/redu/wiki/Examples:-Basic)
