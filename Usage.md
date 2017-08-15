@@ -9,11 +9,12 @@ npm install redu
 
 Redu is comprised of just two functions: `createStore(Component)`, and `createSubscriber(Component, toProps)`.
 
+---
 ### `createStore(Component: React.Component)`: `StoreComponent`
 Creates and returns a `StoreComponent` wrapped around the supplied `Component`.
 
 #### `StoreComponent`
-A `React.Component` that wraps another, and houses you application-level state. Because it is simply a regular React component, you have access to all the usual React component API's (e.g. `StoreComponent.defaultProps`), in addition to the following provided by Redu:
+A `React.Component` that wraps another, and houses your application-level state. Because it is simply a regular React component, you have access to all the usual React component API's (e.g. `StoreComponent.defaultProps`), in addition to the following provided by Redu:
 
 ##### `StoreComponent.initialState`: `Object`
 Setting this property with an object will provide the `StoreComponent` with its initial state. The `StoreComponent's` state
@@ -25,6 +26,7 @@ Setting this property with an object of functions will provide the `StoreCompone
 ##### `StoreComponent.WrappedComponent`: `React.Component`
 This property will return the `Component` that was wrapped by `createStore(Component)`. It is not directly settable.
 
+---
 ### `createSubscriber(Component: React.Component, toProps: function)`: `SubscriberComponent`
 Creates and returns a `SubscriberComponent` wrapped around the supplied `Component`.
 
