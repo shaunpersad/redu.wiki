@@ -17,8 +17,7 @@ Creates and returns a `StoreComponent` wrapped around the supplied `Component`.
 A `React.Component` that wraps another, and houses your application-level state. Because it is simply a regular React component, you have access to all the usual React component API's (e.g. `StoreComponent.defaultProps`), in addition to the following provided by Redu:
 
 ##### -`StoreComponent.initialState`: `Object`
-Setting this property with an object will provide the `StoreComponent` with its initial state. The `StoreComponent's` state
-will be made available to `SubscriberComponents` via the `toProps` function.
+Setting this property with an object will provide the `StoreComponent` with its initial state. The `StoreComponent's` state will be made available to `SubscriberComponents` via the `toProps` function.
 
 ##### -`StoreComponent.actions`: `Object`
 Setting this property with an object of functions will provide the `StoreComponent` with action functions that will be bound to the StoreComponent instance when it is created. These actions will be made available to `SubscriberComponents` via the `toProps` function.
