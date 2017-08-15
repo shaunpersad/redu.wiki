@@ -1,8 +1,7 @@
 The following is a simple color-picker, where we display a list of colors, and allow a single color to be selected.
 
 In this example, we must pass down both an application-level state property (`selectedColor`),
-as well as an action function (`changeColor`), all the way from the `ColorList` top-level component to the `ColorOptions`
-grand-child components:
+as well as an action function (`changeColor`), all the way from the `ColorList` top-level component to the `ColorOptions` grand-child components:
 
 
 ## The "vanilla" React version
@@ -98,12 +97,9 @@ export default ColorOptions;
 
 ## The Redu version
 
-Let's "redu" it. Our goal will be to eliminate the number of props that we need to pass down from the `ColorList`  to
-the `ColorOptions` components.
+Let's "redu" it. Our goal will be to eliminate the number of props that we need to pass down from the `ColorList`  to the `ColorOptions` components.
 
-To accomplish this, we will move all of the shared application-level state and action functions out of the `ColorList`
-component and into the `ColorListStore`. We will then subscribe the `ColorList` and the `ColorOptions` to the
-`ColorListStore` in order to derive what we need from it.
+To accomplish this, we will move all of the shared application-level state and action functions out of the `ColorList` component and into the `ColorListStore`. We will then subscribe the `ColorList` and the `ColorOptions` to the `ColorListStore` in order to derive what we need from it.
 
 ```js
 // app.js, the "entrypoint" of the app.
