@@ -5,7 +5,7 @@ as well as an action function (`changeColor`), all the way from the `ColorList` 
 grand-child components:
 
 
-#### The "vanilla" React version
+## The "vanilla" React version
 
 ```js
 // app.js, the "entrypoint" of the app.
@@ -96,7 +96,7 @@ export default ColorOptions;
 ```
 
 
-#### The Redu version
+## The Redu version
 
 Let's "redu" it. Our goal will be to eliminate the number of props that we need to pass down from the `ColorList`  to
 the `ColorOptions` components.
