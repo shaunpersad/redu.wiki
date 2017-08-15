@@ -3,7 +3,7 @@ All examples are available under the [`examples/`](https://github.com/shaunpersa
 ### Basic example
 The basic example from the  previous section can be found in [`readme-redu/`](https://github.com/shaunpersad/redu/tree/master/examples/readme-redu)
 
-Begin tracing in the [`github-users/src`](https://github.com/shaunpersad/redu/tree/master/examples/readme-redu/src) directory from [`app.js`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/app.js) => [`stores/ColorListStore.js`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/stores/ColorListStore.js) => [`components/ColorList.jsx`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/components/ColorList.jsx), etc.
+Begin tracing in the [`readme-redu/src`](https://github.com/shaunpersad/redu/tree/master/examples/readme-redu/src) directory from [`app.js`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/app.js) => [`stores/ColorListStore.js`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/stores/ColorListStore.js) => [`components/ColorList.jsx`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/components/ColorList.jsx), etc.
 
 ### Real-world example
 In the [`github-users`](https://github.com/shaunpersad/redu/tree/master/examples/github-users) directory, you will find a fully commented real-world example application. The app searches for Github users and allows you to display them.
