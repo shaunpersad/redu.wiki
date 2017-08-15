@@ -7,7 +7,7 @@ npm install redu
 
 ### API
 
-Redu is comprised of just two functions: `createStore(Component)`, and `subscribe(Component, toProps)`.
+Redu is comprised of just two functions: `createStore(Component)`, and `createSubscriber(Component, toProps)`.
 
 #### -`createStore(Component: React.Component)`: `StoreComponent`
 Creates and returns a `StoreComponent` wrapped around the supplied `Component`.
@@ -30,7 +30,7 @@ to house application-wide utilities and configs.
 ###### -`StoreComponent.WrappedComponent`: `React.Component`
 This property will return the `Component` that was wrapped by `createStore(Component)`. It is not directly settable.
 
-#### -`subscribe(Component: React.Component, toProps: function)`: `SubscriberComponent`
+#### -`createSubscriber(Component: React.Component, toProps: function)`: `SubscriberComponent`
 Creates and returns a `SubscriberComponent` wrapped around the supplied `Component`.
 
 ###### -`toProps(storeState: Object, storeProps: Object, storeActions: Object)`: `Object`
@@ -38,7 +38,7 @@ Gives you access to the `StoreComponent's` state, props, and actions. It must re
 the `SubscriberComponent` as props.
 
 ###### -`SubscriberComponent.WrappedComponent`: `React.Component`
-This property will return the `Component` that was wrapped by `subscribe(Component, toProps)`. It is not directly settable.
+This property will return the `Component` that was wrapped by `createSubscriber(Component, toProps)`. It is not directly settable.
 
 
 ----

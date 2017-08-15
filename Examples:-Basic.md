@@ -142,7 +142,7 @@ export default ColorListStore;
 
 ```jsx harmony
 // ColorList.jsx, displays the list of colors
-import { subscribe } from 'redu';
+import { createSubscriber } from 'redu';
 import Color from './Color';
 
 function ColorList(props) {
@@ -161,7 +161,7 @@ function ColorList(props) {
     );
 }
 
-export default subscribe(ColorList, (colorListStoreState, colorListStoreProps) => {
+export default createSubscriber(ColorList, (colorListStoreState, colorListStoreProps) => {
 
     return {
         selectedColor: colorListStoreState.selectedColor,
@@ -187,7 +187,7 @@ export default Color;
 ```
 ```jsx harmony
 // ColorOptions.jsx, displays the relevant options for a particular color.
-import { subscribe } from 'redu';
+import { createSubscriber } from 'redu';
 
 function ColorOptions(props) {
     return (
@@ -198,7 +198,7 @@ function ColorOptions(props) {
     );
 }
 
-export default subscribe(ColorOptions, (colorListStoreState, colorListStoreProps, colorListStoreActions) => {
+export default createSubscriber(ColorOptions, (colorListStoreState, colorListStoreProps, colorListStoreActions) => {
 
     return {
         selectedColor: colorListStoreState.selectedColor,
