@@ -40,4 +40,4 @@ This property will return the `Component` that was wrapped by `createSubscriber(
 
 
 ----
-Next: [Examples: Basic](https://github.com/shaunpersad/redu/wiki/Examples:-Basic)
+Next: [Basic Example](https://github.com/shaunpersad/redu/wiki/Basic-Example)
