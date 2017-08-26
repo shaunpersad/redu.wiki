@@ -2,9 +2,9 @@ All examples are available under the [`examples/`](https://github.com/shaunpersa
 
 
 ### Basic example
-The basic example from the  previous section can be found in [`readme-redu/`](https://github.com/shaunpersad/redu/tree/master/examples/readme-redu)
+The basic example from the  previous section can be found in the [`basic`](https://github.com/shaunpersad/redu/tree/master/examples/basic) directory.
 
-Begin tracing in the [`readme-redu/src`](https://github.com/shaunpersad/redu/tree/master/examples/readme-redu/src) directory from [`app.js`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/app.js) => [`stores/ColorListStore.js`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/stores/ColorListStore.js) => [`components/ColorList.jsx`](https://github.com/shaunpersad/redu/blob/master/examples/readme-redu/src/components/ColorList.jsx), etc.
+Begin tracing in the [`basic/src`](https://github.com/shaunpersad/redu/tree/master/examples/basic/src) directory from [`app.js`](https://github.com/shaunpersad/redu/blob/master/examples/basic/src/app.js) => [`stores/ColorListStore.js`](https://github.com/shaunpersad/redu/blob/master/examples/basic/src/stores/ColorListStore.js) => [`components/ColorList.jsx`](https://github.com/shaunpersad/redu/blob/master/examples/basic/src/components/ColorList.jsx), etc.
 
 
 ### Real-world example
@@ -19,4 +19,20 @@ Important things to note from this example:
 
 
 ### SubStores
-Applications do not necessarily need to rely on a single top-level store. There may be other stores below the top-level store. 
+Applications do not necessarily need to rely on a single top-level store. There may be other stores below the top-level store.
+
+There are two main use cases for implementing a substore:
+
+#### 1. A "mini-app" within a bigger app
+This is when there is a section of your app whose state and relevant action functions are relatively isolated from the rest of the application.
+
+The advantages of implementing a substore here is 1) acting as a "stop-gap" for rendering, since any state changes triggered by the substore or its child components will not propagate up to the entire app, but will stop at the substore, and 2) better organization of the state, props, and action functions of very large applications.
+
+An example of this type of substore can be found in the [`github-users-substore`](https://github.com/shaunpersad/redu/tree/master/examples/github-users-substore) directory. In this example,
+the user section is broken out into its own substore.
+
+#### 1. A "higher-level" state that can keep track of or modify the app's state
+A concrete example of what this means is implementing an "undo" button for the entirety of your app. In this scenario, you'd need to keep track of all of your app's state changes, and when the undo button is clicked, revert back to a previous state.
+
+An example of this type of substore can be found in the [`basic-substore`](https://github.com/shaunpersad/redu/tree/master/examples/basic-substore) directory. In this example,
+the color picker from our basic example now implements an undo button, which reverts back to the previously selected color.
