@@ -16,7 +16,7 @@ Important things to note from this example:
 - By viewing the `PageStore.js` file, you should be able to determine almost exactly what this app does and how it does it by inspecting the singular `initialState` object, the defined actions that you can perform to modify the state, and the supplied props.
 - In `app.js` we're mounting the `PageStore` component, not the `Page` component, because `PageStore` wraps `Page` to become the new top-level component.
 - Not every child component needed to be a `SubscriberComponent`, only the ones that needed to derive their props out of the `PageStore` `StoreComponent`.
-- As a result of removing state from the components, most of the child components could be represented as functional components, rather than class-based.
+- As a result of removing state from the components, most of the child components can be represented as functional components, rather than class-based.
 
 
 ### SubStores
