@@ -28,8 +28,8 @@ There are two main use cases for implementing a substore:
 This is when there is a section of your app whose state and relevant action functions are relatively isolated from the rest of the application.
 
 The advantages of implementing a substore here is: 
-1. Acting as a "stop-gap" for rendering, since any state changes triggered by the substore' child components will not propagate up to the entire app to the top-level store, but will stop at the substore. This results in better performance for larger application.
-2. Better organization of the state, props, and action functions of very large applications.
+- Acting as a "stop-gap" for rendering, since any state changes triggered by the substore' child components will not propagate up to the entire app to the top-level store, but will stop at the substore. This results in better performance for larger application.
+- Better organization of the state, props, and action functions of very large applications.
 
 An example of this type of substore can be found in the [`github-users-substore`](https://github.com/shaunpersad/redu/tree/master/examples/github-users-substore) directory. This example is derived from the [`github-users`](https://github.com/shaunpersad/redu/tree/master/examples/github-users) example, with the addition of now being able to search through the selected user's repos. In this example,
 the user section is broken out into its own substore.
