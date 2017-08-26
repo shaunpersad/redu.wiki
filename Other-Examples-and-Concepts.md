@@ -20,7 +20,7 @@ Important things to note from this example:
 
 
 ### SubStores
-Applications do not necessarily need to rely on a single top-level store. There may be other stores below the top-level store. These types of stores are called "substores" because 1) they are "below" (_sub_) some other store, and 2) they are usually _sub_scribed to the store above them.
+Applications do not necessarily need to rely on a single top-level store. There may be other stores below the top-level store. These types of stores are called "substores" because 1) they are "below" (_sub_) some other store, and 2) they are usually _sub_-scribed to the store above them.
 
 There are two main use cases for implementing a substore:
 
