@@ -208,3 +208,6 @@ and solved [problem #2](https://github.com/shaunpersad/redu#problem-2-scattered-
 
 And of course, [problem #3](https://github.com/shaunpersad/redu#problem-3-redux-boilerplate) is solved as well, since we had no need to create action creators or reducers.
 
+
+----
+Next: [Other Examples and Concepts](https://github.com/shaunpersad/redu/wiki/Other-Examples-and-Concepts)
