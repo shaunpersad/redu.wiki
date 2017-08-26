@@ -34,7 +34,7 @@ The advantages of implementing a substore here is:
 An example of this type of substore can be found in the [`github-users-substore`](https://github.com/shaunpersad/redu/tree/master/examples/github-users-substore) directory. This example is derived from the [`github-users`](https://github.com/shaunpersad/redu/tree/master/examples/github-users) example, with the addition of now being able to search through the selected user's repos. In this example,
 the user section is broken out into its own substore.
 
-#### 2. A "higher-level" state that can keep track of or modify the app's state
+#### 2. A "higher-level" store that can keep track of or modify the app's state
 A concrete example of what this means is implementing an "undo" button for the entirety of your app. In this scenario, you'd need to keep track of all of your app's state changes, and when the undo button is clicked, revert back to a previous state. This scenario treats the "regular" store as the substore, and implements a store above that one to manage the history.
 
 An example of this type of substore can be found in the [`basic-substore`](https://github.com/shaunpersad/redu/tree/master/examples/basic-substore) directory. In this example,
